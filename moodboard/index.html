@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>II — Visage | Appearance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+  <style>
+    /* Estilo base para visualización independiente */
+    body {
+      margin: 0;
+      padding: 40px 16px;
+      background-color: #f2f0ec;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+    }
+
+    html.wom-luna body {
+      background-color: #0e0f14;
+    }
+
+    /* =========================================
+       FICHA VISAGE (Misma gama que setlist-poster)
+       ========================================= */
+    .visage-poster, .visage-poster * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Cormorant Garamond', Georgia, serif !important;
+    }
+
+    .visage-poster {
+      --vp-paper: #ffffff;
+      --vp-ink: #1e1c1a;
+      --vp-muted: #3d3935;
+      --vp-accent: #b9996b;
+      --vp-border-outer: #7E8696;
+      --vp-border-inner: rgba(30, 28, 26, 0.72);
+      --vp-divider: rgba(30, 28, 26, 0.22);
+      --vp-frame-bg: #f4f1ec;
+      --vp-frame-border: #7E8696;
+      --vp-fan-fill: #f3ece0;
+
+      position: relative;
+      width: 100%;
+      max-width: 820px;
+      margin: 0 auto;
+      padding: clamp(16px, 3.6vw, 30px) clamp(14px, 4vw, 34px) clamp(20px, 4.2vw, 36px);
+      background-color: var(--vp-paper);
+      color: var(--vp-ink);
+      border: 1px solid var(--vp-border-outer);
+      background-image:
+        radial-gradient(circle at 18% 22%, rgba(92, 82, 70, .08) 0%, transparent 45%),
+        radial-gradient(circle at 82% 76%, rgba(65, 58, 50, .09) 0%, transparent 50%);
+    }
+
+    /* Modo oscuro (wom-luna) */
+    html.wom-luna .visage-poster {
+      --vp-paper: #15161C;
+      --vp-ink: #ececf0;
+      --vp-muted: #9aa1b2;
+      --vp-border-inner: rgba(236, 236, 240, 0.72);
+      --vp-divider: rgba(236, 236, 240, 0.22);
+      --vp-frame-bg: #1e2029;
+      --vp-frame-border: rgba(236, 236, 240, 0.45);
+      --vp-fan-fill: #232530;
+    }
+
+    /* Modo claro explícito */
+    html:not(.wom-luna) .visage-poster {
+      --vp-paper: #ffffff;
+      --vp-ink: #1e1c1a;
+      --vp-muted: #3d3935;
+      --vp-border-inner: rgba(30, 28, 26, 0.72);
+      --vp-divider: rgba(30, 28, 26, 0.22);
+      --vp-frame-bg: #f4f1ec;
+      --vp-frame-border: #7E8696;
+      --vp-fan-fill: #f3ece0;
+    }
+
+    /* Textura sutil de papel en modo claro */
+    .visage-poster::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background-image:
+        radial-gradient(circle at 18% 22%, rgba(92, 82, 70, .08) 0%, transparent 45%),
+        radial-gradient(circle at 82% 76%, rgba(65, 58, 50, .09) 0%, transparent 50%),
+        repeating-linear-gradient(0deg, rgba(45, 40, 35, .018) 0px, rgba(45, 40, 35, .018) 1px, transparent 1px, transparent 3px);
+    }
+
+    html.wom-luna .visage-poster::before {
+      background-image: none;
+    }
+
+    /* Marco interior */
+    .visage-frame {
+      position: relative;
+      z-index: 4;
+      border: 1px solid var(--vp-border-inner);
+      padding: clamp(24px, 4vw, 44px) clamp(18px, 4.5vw, 48px);
+    }
+
+    /* Encabezado superior (II / VISAGE) */
+    .visage-poster .vp-crest {
+      text-align: center !important;
+      margin-bottom: 14px !important;
+    }
+
+    .visage-poster p.vp-roman {
+      font-size: clamp(16px, 2.2vw, 21px) !important;
+      font-weight: 700 !important;
+      letter-spacing: .18em !important;
+      color: var(--vp-accent) !important;
+      line-height: 1.1 !important;
+      margin: 0 !important;
+    }
+
+    .visage-poster p.vp-subtitle {
+      font-size: clamp(9.5px, 1.2vw, 11.5px) !important;
+      font-weight: 700 !important;
+      letter-spacing: .24em !important;
+      text-transform: uppercase !important;
+      color: var(--vp-muted) !important;
+      margin-top: 3px !important;
+    }
+
+    /* Título caligráfico y abanico */
+    .visage-poster .vp-header {
+      text-align: center !important;
+      margin-bottom: 22px !important;
+    }
+
+    .visage-poster h1.vp-script {
+      font-family: 'Alex Brush', cursive !important;
+      font-size: clamp(46px, 7.5vw, 72px) !important;
+      font-weight: 400 !important;
+      color: var(--vp-accent) !important;
+      line-height: 0.9 !important;
+      margin: 0 !important;
+      text-transform: none !important;
+    }
+
+    .visage-poster .vp-fan {
+      margin: -6px auto 14px !important;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .visage-poster .vp-fan img {
+      max-width: 140px;
+      height: auto;
+      display: block;
+    }
+
+    .visage-poster h2.vp-heading {
+      font-size: clamp(14px, 2vw, 17px) !important;
+      font-weight: 700 !important;
+      letter-spacing: .18em !important;
+      text-transform: uppercase !important;
+      color: var(--vp-ink) !important;
+      margin: 0 !important;
+    }
+
+    /* Bloques de texto y divisores */
+    .visage-poster p.vp-traits {
+      font-size: clamp(12px, 1.5vw, 13.5px) !important;
+      font-style: italic !important;
+      line-height: 1.55 !important;
+      color: var(--vp-muted) !important;
+      text-align: center !important;
+      padding: 0 8px !important;
+    }
+
+    .visage-poster hr.vp-divider {
+      border: 0 !important;
+      height: 1px !important;
+      background-color: var(--vp-divider) !important;
+      margin: 18px auto !important;
+      width: 100%;
+    }
+
+    .visage-poster p.vp-description {
+      font-size: clamp(13.5px, 1.6vw, 15px) !important;
+      line-height: 1.7 !important;
+      color: var(--vp-ink) !important;
+      text-align: justify !important;
+      padding: 0 8px !important;
+    }
+
+    /* Cuadrícula de 3 columnas */
+    .visage-poster .vp-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      column-gap: clamp(14px, 2.6vw, 24px);
+      row-gap: clamp(20px, 3vw, 28px);
+      margin-top: 30px;
+    }
+
+    .visage-poster .vp-col {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    /* Marco en arco */
+    .visage-poster .vp-arch-frame {
+      background-color: var(--vp-frame-bg);
+      padding: 10px 10px 14px 10px;
+      border-radius: 120px 120px 2px 2px;
+      border: 1px solid var(--vp-frame-border);
+      box-shadow: inset 0 0 0 1px rgba(25, 22, 19, .12);
+      margin-bottom: 14px;
+    }
+
+    .visage-poster .vp-arch-img {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      overflow: hidden;
+      border-radius: 110px 110px 1px 1px;
+      background: #231e1b;
+      box-shadow: inset 0 0 0 1px rgba(25, 22, 19, .25);
+    }
+
+    .visage-poster .vp-arch-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      filter: sepia(0.32) contrast(1.08) brightness(0.92) saturate(0.76);
+      transition: filter .25s ease;
+    }
+
+    .visage-poster .vp-arch-img:hover img {
+      filter: sepia(0.12) contrast(1.04) brightness(0.98) saturate(0.92);
+    }
+
+    .visage-poster h3.vp-col-title {
+      font-size: clamp(12.5px, 1.6vw, 15px) !important;
+      font-weight: 700 !important;
+      letter-spacing: .14em !important;
+      text-transform: uppercase !important;
+      line-height: 1.25 !important;
+      color: var(--vp-ink) !important;
+      margin: 0 0 8px 0 !important;
+      min-height: 36px;
+    }
+
+    .visage-poster p.vp-col-text {
+      font-size: clamp(12.5px, 1.45vw, 13.5px) !important;
+      line-height: 1.55 !important;
+      color: var(--vp-muted) !important;
+      text-align: left !important;
+    }
+
+    /* Responsivo */
+    @media (max-width: 640px) {
+      .visage-poster .vp-grid {
+        grid-template-columns: 1fr;
+      }
+      .visage-poster .vp-arch-frame {
+        max-width: 240px;
+        width: 100%;
+        margin: 0 auto 14px;
+      }
+      .visage-poster h3.vp-col-title {
+        min-height: auto;
+        text-align: center !important;
+      }
+      .visage-poster p.vp-col-text {
+        text-align: center !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="visage-poster">
+    <section class="visage-frame">
+      
+      <!-- Encabezado superior -->
+      <header class="vp-crest">
+        <p class="vp-roman">II</p>
+        <p class="vp-subtitle">Visage</p>
+      </header>
+
+      <!-- Título principal y abanico -->
+      <div class="vp-header">
+        <h1 class="vp-script">Appearance</h1>
+        
+        <!-- Puedes sustituir este SVG por un <img src="URL_ABANICO.png" alt=""> -->
+        <div class="vp-fan">
+          <svg viewBox="0 0 200 95" width="136" height="65" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M100 88 L14 72 A88 88 0 0 1 186 72 Z" fill="var(--vp-fan-fill)" stroke="var(--vp-accent)" stroke-width="1.5"/>
+            <path d="M100 88 L36 38 M100 88 L66 18 M100 88 L100 12 M100 88 L134 18 M100 88 L164 38" stroke="var(--vp-accent)" stroke-opacity="0.55" stroke-width="1.2"/>
+            <path d="M100 88 L72 80 A30 30 0 0 1 128 80 Z" fill="var(--vp-accent)"/>
+            <circle cx="100" cy="86" r="3.5" fill="var(--vp-paper)"/>
+          </svg>
+        </div>
+
+        <h2 class="vp-heading">General Regard</h2>
+      </div>
+
+      <!-- Primera barra de rasgos -->
+      <p class="vp-traits">
+        Llamativa &bull; Discreta &bull; Refinada &bull; Inolvidable / Impone presencia al entrar o se mezcla con sutileza / Rasgo distintivo que comenta la sociedad.
+      </p>
+
+      <hr class="vp-divider">
+
+      <!-- Descripción general -->
+      <p class="vp-description">
+        Escribe aquí la descripción física y el porte general del personaje. Puedes detallar su manera de moverse en los salones, la expresión habitual de su rostro, el tono de su voz o cualquier detalle visual que destaque a primera vista. El bloque se adapta automáticamente a la extensión de tu texto.
+      </p>
+
+      <hr class="vp-divider">
+
+      <!-- Segunda barra de rasgos -->
+      <p class="vp-traits">
+        Altura y complexión &bull; Postura y movimiento &bull; Manos &bull; Ojos &bull; Voz &bull; Tez &bull; Expresión &bull; Detalles adicionales
+      </p>
+
+      <!-- Galería de 3 columnas con marcos en arco -->
+      <div class="vp-grid">
+        
+        <!-- Columna 1 -->
+        <article class="vp-col">
+          <div class="vp-arch-frame">
+            <figure class="vp-arch-img">
+              <img src="https://via.placeholder.com/300x400/231e1b/ececf0?text=Foto+1" alt="Siluetas preferidas">
+            </figure>
+          </div>
+          <h3 class="vp-col-title">Preferred<br>Silhouettes</h3>
+          <p class="vp-col-text">
+            Describe aquí los cortes, tejidos, caídas y estilos de vestimenta que predominan en el guardarropa del personaje.
+          </p>
+        </article>
+
+        <!-- Columna 2 -->
+        <article class="vp-col">
+          <div class="vp-arch-frame">
+            <figure class="vp-arch-img">
+              <img src="https://via.placeholder.com/300x400/231e1b/ececf0?text=Foto+2" alt="Colores asociados">
+            </figure>
+          </div>
+          <h3 class="vp-col-title">Associated<br>Colors</h3>
+          <p class="vp-col-text">
+            Detalla la paleta cromática habitual del personaje, tanto en sus atuendos cotidianos como en bailes o veladas formales.
+          </p>
+        </article>
+
+        <!-- Columna 3 -->
+        <article class="vp-col">
+          <div class="vp-arch-frame">
+            <figure class="vp-arch-img">
+              <img src="https://via.placeholder.com/300x400/231e1b/ececf0?text=Foto+3" alt="Joyas y reliquias">
+            </figure>
+          </div>
+          <h3 class="vp-col-title">Jewelry and<br>Heirlooms</h3>
+          <p class="vp-col-text">
+            Menciona joyas familiares, broches, anillos, abanicos o reliquias con valor sentimental que suele llevar consigo.
+          </p>
+        </article>
+
+      </div>
+
+    </section>
+  </div>
+
+</body>
+</html>
