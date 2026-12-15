@@ -30,16 +30,16 @@
 
 html.wom-luna .setlist-poster {
   --poster-paper: #15161C;
-  --poster-header: #ececf0;
-  --poster-song: #ececf0;
+  --poster-header: #b9cbea;
+  --poster-song: #afc0de;
   --poster-artist: #9aa1b2;
 }
 
 html:not(.wom-luna) .setlist-poster {
   --poster-paper: #ffffff;
-  --poster-header: #1e1c1a;
-  --poster-song: #1e1c1a;
-  --poster-artist: #3d3935;
+  --poster-header: #3e5a8c;
+  --poster-song: #1f2a44;
+  --poster-artist: #56627e;
 }
 
 .setlist-poster::before {
