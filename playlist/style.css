@@ -22,7 +22,6 @@
   background-color: var(--poster-paper);
   color: var(--poster-header);
   border: 1px solid #7E8696;
-  font-family: 'Cormorant Garamond', Georgia, serif !important;
   background-image:
     radial-gradient(circle at 18% 22%, rgba(92, 82, 70, .08) 0%, transparent 45%),
     radial-gradient(circle at 82% 76%, rgba(65, 58, 50, .09) 0%, transparent 50%);
@@ -77,14 +76,14 @@ html:not(.wom-luna) .setlist-poster::before {
   padding: 0 4px clamp(10px, 1.8vw, 14px);
 }
 
-p.header-center  {
+.header-center  {
   font-family: 'Alex Brush', cursive !important;
   text-transform: capitalize; 
   font-size: 52px;
   margin-bottom: 0px;
 }
 
-.setlist-poster .poster-header p.header-left {
+.setlist-poster .poster-header .header-left {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-size: clamp(9.5px, 1.3vw, 11.5px) !important;
   font-weight: 700 !important;
@@ -97,8 +96,8 @@ p.header-center  {
   text-align: left !important;
 }
 
-.setlist-poster .poster-header p.header-center {
-  font-family: 'Pinyon Script', 'Snell Roundhand', cursive !important;
+.setlist-poster .poster-header .header-center {
+  font-family: 'Alex Brush', cursive !important;
   font-size: clamp(14px, 2.2vw, 18.5px) !important;
   font-weight: 400 !important;
   letter-spacing: normal !important;
@@ -111,7 +110,7 @@ p.header-center  {
   text-align: center !important;
 }
 
-.setlist-poster .poster-header p.header-right {
+.setlist-poster .poster-header .header-right {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-size: clamp(9.5px, 1.3vw, 11.5px) !important;
   font-weight: 700 !important;
@@ -222,7 +221,7 @@ p.header-center  {
   padding-top: 9px !important;
 }
 
-.setlist-poster .track-label p.track-song {
+.setlist-poster .track-label .track-song {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-size: clamp(13px, 1.75vw, 16px) !important;
   font-weight: 700 !important;
@@ -237,7 +236,7 @@ p.header-center  {
   word-break: break-word;
 }
 
-.setlist-poster .track-label p.track-artist {
+.setlist-poster .track-label .track-artist {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-size: clamp(11px, 1.35vw, 12.5px) !important;
   font-style: italic !important;
@@ -264,9 +263,9 @@ p.header-center  {
     gap: 4px;
   }
 
-  .setlist-poster .poster-header p.header-left,
-  .setlist-poster .poster-header p.header-center,
-  .setlist-poster .poster-header p.header-right {
+  .setlist-poster .poster-header .header-left,
+  .setlist-poster .poster-header .header-center,
+  .setlist-poster .poster-header .header-right {
     text-align: center !important;
   }
 
@@ -290,7 +289,7 @@ html.wom-luna .setlist-poster::before {
   background-image: none;
 }
 
-.setlist-poster .track-label p.track-song {
+.setlist-poster .track-label .track-song {
   display: -webkit-box;
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 2;
