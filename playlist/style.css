@@ -76,12 +76,6 @@ html:not(.wom-luna) .setlist-poster::before {
   padding: 0 4px clamp(10px, 1.8vw, 14px);
 }
 
-.header-center  {
-  font-family: 'Alex Brush', cursive !important;
-  text-transform: capitalize; 
-  font-size: 52px;
-  margin-bottom: 0px;
-}
 
 .setlist-poster .poster-header .header-left {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
@@ -98,7 +92,7 @@ html:not(.wom-luna) .setlist-poster::before {
 
 .setlist-poster .poster-header .header-center {
   font-family: 'Alex Brush', cursive !important;
-  font-size: clamp(14px, 2.2vw, 18.5px) !important;
+  font-size: 52px;
   font-weight: 400 !important;
   letter-spacing: normal !important;
   line-height: 1 !important;
