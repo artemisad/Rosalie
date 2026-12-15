@@ -2,20 +2,14 @@
 
 .firm-a{
     font-size: 20px; 
-    color:#8c735b;
+    color:#B5788F;
 } 
 
 .firm-a a{
-    text-shadow: 0 0 2px #8c735b; 
-    color: #8c735b!important;
+    text-shadow: 0 0 2px #a95f7b; 
+    color: #B5788F!important;
 }
 
-.rose-title { 
-    font-family: 'Alex Brush', cursive; 
-    font-size: 32px; font-weight: normal; 
-    letter-spacing: 0.5px; color: #8c735b; 
-    margin-bottom: 4px; line-height: 1.1; 
-} 
 .rose-frame { 
     width: 279px; 
     height: 162px; 
