@@ -75,7 +75,6 @@ html:not(.wom-luna) .setlist-poster::before {
   align-items: baseline;
   gap: 8px;
   padding: 0 4px clamp(10px, 1.8vw, 14px);
-  text-transform: uppercase;
 }
 
 .setlist-poster .poster-header p.header-left {
@@ -84,19 +83,25 @@ html:not(.wom-luna) .setlist-poster::before {
   font-weight: 700 !important;
   letter-spacing: .14em !important;
   line-height: 1.2 !important;
+  text-transform: uppercase !important;
   margin: 0 !important;
   padding: 0 !important;
   color: var(--poster-header) !important;
   text-align: left !important;
 }
 
+p.header-center {
+  font:400 30px / 1.1 'Pinyon Script', 'Snell Roundhand', cursive!important;
+}
+
 .setlist-poster .poster-header p.header-center {
   font-family: 'Pinyon Script', 'Snell Roundhand', cursive !important;
   font-size: clamp(14px, 2.2vw, 18.5px) !important;
-  font-weight: 700 !important;
-  letter-spacing: .18em !important;
+  font-weight: 400 !important;
+  letter-spacing: normal !important;
   line-height: 1 !important;
   text-transform: none !important;
+  font-variant: normal !important;
   margin: 0 !important;
   padding: 0 !important;
   color: var(--poster-header) !important;
@@ -109,6 +114,7 @@ html:not(.wom-luna) .setlist-poster::before {
   font-weight: 700 !important;
   letter-spacing: .14em !important;
   line-height: 1.2 !important;
+  text-transform: uppercase !important;
   margin: 0 !important;
   padding: 0 !important;
   color: var(--poster-header) !important;
