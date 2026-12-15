@@ -1,5 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600;1,700&family=Pinyon+Script&display=swap');
-
+@import url('https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap');
 .setlist-poster,
 .setlist-poster * {
   box-sizing: border-box;
@@ -77,6 +77,13 @@ html:not(.wom-luna) .setlist-poster::before {
   padding: 0 4px clamp(10px, 1.8vw, 14px);
 }
 
+p.header-center  {
+  font-family: 'Alex Brush', cursive !important;
+  text-transform: capitalize; 
+  font-size: 52px;
+  margin-bottom: 0px;
+}
+
 .setlist-poster .poster-header p.header-left {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-size: clamp(9.5px, 1.3vw, 11.5px) !important;
@@ -88,10 +95,6 @@ html:not(.wom-luna) .setlist-poster::before {
   padding: 0 !important;
   color: var(--poster-header) !important;
   text-align: left !important;
-}
-
-p.header-center {
-  font:400 30px / 1.1 'Pinyon Script', 'Snell Roundhand', cursive!important;
 }
 
 .setlist-poster .poster-header p.header-center {
