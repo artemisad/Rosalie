@@ -80,7 +80,7 @@ html.wom-luna .moodboard-poster::before {
   margin-bottom: 22px !important;
 }
 
-.moodboard-poster p.mb-script {
+.moodboard-poster .mb-script {
   font-family: 'Alex Brush', cursive !important;
   font-size: clamp(46px, 7.5vw, 72px) !important;
   font-weight: 400 !important;
@@ -93,7 +93,7 @@ html.wom-luna .moodboard-poster::before {
 }
 
 /* Bloques de texto y divisores */
-.moodboard-poster p.mb-traits {
+.moodboard-poster .mb-traits {
   font-size: clamp(12px, 1.5vw, 13.5px) !important;
   font-style: italic !important;
   line-height: 1.55 !important;
@@ -168,7 +168,7 @@ html.wom-luna .moodboard-poster::before {
   pointer-events: none;
 }
 
-.moodboard-poster p.mb-col-title {
+.moodboard-poster .mb-col-title {
   font-size: clamp(12.5px, 1.6vw, 15px) !important;
   font-weight: 700 !important;
   letter-spacing: .14em !important;
@@ -181,7 +181,7 @@ html.wom-luna .moodboard-poster::before {
   text-align: left !important;
 }
 
-.moodboard-poster p.mb-col-text {
+.moodboard-poster .mb-col-text {
   font-size: clamp(12.5px, 1.45vw, 13.5px) !important;
   line-height: 1.55 !important;
   color: var(--mb-muted) !important;
@@ -200,12 +200,12 @@ html.wom-luna .moodboard-poster::before {
     margin: 0 auto 14px;
   }
 
-  .moodboard-poster p.mb-col-title {
+  .moodboard-poster .mb-col-title {
     min-height: auto;
     text-align: center !important;
   }
 
-  .moodboard-poster p.mb-col-text {
+  .moodboard-poster .mb-col-text {
     text-align: center !important;
   }
 }
