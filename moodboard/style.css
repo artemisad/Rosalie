@@ -71,9 +71,6 @@ html.wom-luna .moodboard-poster::before {
 .moodboard-poster .mb-header {
   text-align: center !important;
   margin-bottom: 22px !important;
-  font-family: 'Alex Brush', cursive !important;
-  font-size: 52px;
-  color: var(--wom-deep);
 }
 
 .moodboard-poster .mb-script {
